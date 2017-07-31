@@ -2,6 +2,6 @@ Walkthrough: https://watchforce.blog/2017/07/26/using-amazon-iot-dash-with-sales
 
 Make sure your Applet has the event name of Dash Serial Number + ' - ' + event type. Example: '123456789 - SINGLE'. Once finished, make sure you create an Applet for each of the 3 click types of the Dash button. SINGLE, DOUBLE, LONG.
 
-https://watchguard.app.box.com/files/0/f/33999137957/1/f_204462075759
+https://watchguard.box.com/s/3zbykeh9k3v2c95zh2edgtjx1jxz9u88
 
-https://watchguard.app.box.com/files/0/f/33999137957/1/f_204462549913
+https://watchguard.box.com/s/qegn5zb758jw4ovmej63t5q00tign4tt
